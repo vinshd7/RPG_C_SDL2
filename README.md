@@ -77,12 +77,15 @@ RPGC/
 
 ### Système de Combat  
 - **Combats au tour par tour** : Attaques physiques et sorts magiques  
-- **4 classes de personnage** : Guerrier, Mage, Voleur (chaque classe a ses stats et effets spéciaux)
+- **2 classes de personnage** : Guerrier et Mage
 - **Système de mana et HP** : Gestion des points de vie et mana  
 - **Ennemis variés** : Monstres classiques (sbières) + 3 Boss finaux  
 
 ### Monde & Exploration 
-- **Grille hexagonale** à tuiles colorées avec terrain pondéré
+- **Grille orthogonale** à tuiles colorées
+- **Mini-map intégrée** affichant la position du joueur et les zones explorées
+- **Carte complète en grand format** consultable pendant l’exploration
+- **Brouillard de guerre** masquant les zones de la carte qui n’ont pas encore été découvertes
 - **Objets collectables** : Coffres, items d'inventaire et consommables  
 - **Quêtes objectives** : Objectif principal "Tue [Nom du Boss]"  
 - Sauvegarde/Rechargement de partie (save/load system) 
@@ -154,6 +157,6 @@ Ce projet suit une architecture modulaire propre :
 |------|----------------|
 | ![Menu](screenshots/menu.png) | ![Dialogue intro](screenshots/Dialogue_intro.png) |
 
-| Scène de combat | Île (vue 1) | Île (vue 2) |
+| Scène de combat | Scène de combat (vue 2) | Dernière île (vue 2) |
 |-----------------|-------------|-------------|
 | ![Combat](screenshots/Scene_combat.png) | ![Île](screenshots/Ile_2.png) | ![Île](screenshots/ile_3.png) |

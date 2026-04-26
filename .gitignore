@@ -1,0 +1,23 @@
+# Exécutable
+game
+
+# Fichiers objets compilés
+obj/
+*.o
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.swp
+*.out
+
+# macOS
+.DS_Store
+
+# Éditeurs / IDE
+.vscode/
+.idea/
+
+# Fichiers de build éventuels
+*.dSYM/
+
