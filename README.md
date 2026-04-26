@@ -79,7 +79,7 @@ RPGC/
 - **Combats au tour par tour** : Attaques physiques et sorts magiques  
 - **2 classes de personnage** : Guerrier et Mage
 - **Système de mana et HP** : Gestion des points de vie et mana  
-- **Ennemis variés** : Monstres classiques (sbières) + 3 Boss finaux  
+- **Ennemis variés** : Monstres classiques (sbires) + 3 Boss finaux  
 
 ### Monde & Exploration 
 - **Grille orthogonale** à tuiles colorées
