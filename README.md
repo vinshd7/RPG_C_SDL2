@@ -1,4 +1,4 @@
-# RPG en C - Jeu de Rôle Terminal (SDL2)
+# RPG en C (SDL2)
 
 [![C](https://img.shields.io/badge/C-17-blue.svg)](https://en.cppreference.com/w/c/)
 [![SDL2](https://img.shields.io/badge/SDL2-2.0-green.svg)](https://www.libsdl.org/)
